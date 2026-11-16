@@ -1,11 +1,11 @@
 {
   "vendor": "Analog Devices (Maxim)",
-  "generated": "2026-11-09",
+  "generated": "2026-11-16",
   "sources": [
     {
       "name": "msdk",
       "url": "https://github.com/analogdevicesinc/msdk",
-      "version": "2955066158dfcb5212f6328fb6ddcff265156c1e",
+      "version": "192b5adc377fe67f813ede8294c5531b25f583c4",
       "license": "Apache-2.0",
       "files": 16
     }
